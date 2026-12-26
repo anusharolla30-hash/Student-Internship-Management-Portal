@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
@@ -16,7 +17,9 @@
       <a href="attendance.html">Attendance</a> |
       <a href="contact.html">Contact</a>
     </nav>
-    <br><br>
+    
+    <hr>
+    
     <main>
       <section>
         <h2>Student Information</h2>
@@ -24,21 +27,21 @@
         <p>Internship Domain: Full Stack Development</p>
         <p>Duration: 3 Months</p>
       </section>
-
+      <hr>
       <section>
-        <h2>Task Progress</h2>
+        <h2 id="task-progress">Task Progress</h2>
         <progress value="60" max="100"></progress>
         <p>60% Completed</p>
       </section>
-
+      <hr>
       <section>
-        <h2>Attendance</h2>
+        <h2 id="attendance">Attendance</h2>
         <meter value="85" min="0" max="100"></meter>
         <p>85% Attendance</p>
       </section>
-
+      <hr>
       <section>
-        <h2>Submission Status</h2>
+        <h2 id="submission-status">Submission Status</h2>
         <p>Project Status: In Progress</p>
       </section>
     </main>
